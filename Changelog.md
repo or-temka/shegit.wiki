@@ -1,6 +1,6 @@
 ## v1.0.2
 
-### November 4, 2024
+**November 4, 2024**
 
 - Added README for developers
 - #64
@@ -13,7 +13,7 @@
 
 ## v1.0.1
 
-### October 24, 2024
+**October 24, 2024**
 
-* Added `_.rgbArrayToObject`: convert rgb array to object
-* Added `_.toColor`: convert any color to any color
+- Added `_.rgbArrayToObject`: convert rgb array to object
+- Added `_.toColor`: convert any color to any color
