@@ -1,12 +1,21 @@
+# v1.0
+
 ## v1.0.2
 
 **November 4, 2024**
 
+### Features
+
+- prev functions to new packages ([#64](https://github.com/or-temka/shegit/pull/64)):
+  - `@shegit/rgb-array-to-obj` (rgbArrayToObj orig func)
+  - `@shegit/to-color` (toColor orig func)
+
+### Documentation
+
 - Added README for developers
-- #64
-  - prev functions to new packages:
-    - `@shegit/rgb-array-to-obj` (rgbArrayToObj orig func)
-    - `@shegit/to-color` (toColor orig func)
+
+### Fixes
+
 - edited `toColor` function:
   - changed link for rgbArrayToColor to dependence from `@shegit/rgb-array-to-obj`
 
