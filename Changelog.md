@@ -1,5 +1,17 @@
 # v1.0
 
+## v1.0.3
+
+**November 28, 2024**
+
+### Documentation
+
+- Added Documentation for russian language
+
+### Fixes
+
+- Updated types for Type Script for functions: `toColor`, `rgbArrayToObj`
+
 ## v1.0.2
 
 **November 4, 2024**
