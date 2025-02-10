@@ -1,5 +1,83 @@
 # v1.0
 
+## v1.1.0
+
+**February 10, 2025**
+
+### 🚀 Features
+
+#### New functions
+
+- "Operations" category:
+
+  - `resolveValue`
+  - `resolveFunction`
+  - `resolveMap`
+  - `resolveSet`
+  - `resolveDate`
+  - `resolveObject`
+  - `resolveArray`
+  - `resolveString`
+  - `resolveBoolean`
+  - `resolveNumber`
+
+- "Util" category:
+
+  - `noop`
+
+- "Math" category:
+
+  - `absoluteFloor`
+
+- "Color" category:
+
+  - RGB color:
+
+    - `rgbObjToString`
+    - `rgbStringToObj`
+
+  - HSV color:
+
+    - `rgbObjToHsvObj`
+    - `hsvObjToRgbObj`
+    - `hsvStringToObj`
+    - `hsvArrayToObj`
+    - `hsvObjToString`
+    - `hsvObjToArray`
+
+  - HEX color:  
+
+    - `hexStringToRgbObj`
+    - `rgbObjToHexString`
+
+  - CMYK color:
+
+    - `rgbObjToCmykObj`
+    - `cmykObjToRgbObj`
+    - `cmykStringToObj`
+    - `cmykObjToString`
+    - `cmykArrayToObj`
+    - `cmykObjToArray`
+
+#### Updated functions
+
+- `toColor` function.
+  - Added support color formats: HEX, CMYK, HSV.
+  - Strings support - including for RGB, HEX, CMYK, HSV.
+
+#### And more
+
+- added `VERSION` variable
+
+### 🐛 Bug fix
+
+- Fixed problem with `null` value for `toColor`, `rgbObjToArray`, `rgbArrayToObj` functions
+
+### 📝 Documentation
+
+- Added `README.md` file for npm
+
+
 ## v1.0.3
 
 **November 28, 2024**
