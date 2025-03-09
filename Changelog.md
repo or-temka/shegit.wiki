@@ -1,5 +1,33 @@
 # v1.0
 
+## 1.2.0
+
+**March 9, 2025**
+
+### 🚀 Features
+
+#### New functions
+
+- "Operations" category:
+
+  - `deepCopy`
+  - `compareObjects`
+  - `chunkArray`
+  - `mapObjectKeys`
+  - `getRandomValue`
+  - `isEmpty`
+
+- "Util" category:
+
+  - `delay`
+
+- "String" category:
+
+  - `capitalizeFirstLetter`
+  - `toSnakeCase`
+  - `toCamelCase`
+
+
 ## v1.1.0
 
 **February 10, 2025**
