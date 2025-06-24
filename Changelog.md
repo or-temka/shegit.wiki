@@ -1,5 +1,27 @@
 # v1.0
 
+## 1.3.0
+
+**June 23, 2025**
+
+### 🚀 Features
+
+#### New functions
+
+- "Operations" category:
+
+  - `mergeObjects`
+
+- "Util" category:
+
+  - `delay`
+  - `delay`
+  - `delay`
+
+### 📝 Documentation
+
+- Update `README.md` file for npm
+
 ## 1.2.0
 
 **March 9, 2025**
