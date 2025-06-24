@@ -14,9 +14,16 @@
 
 - "Util" category:
 
-  - `delay`
-  - `delay`
-  - `delay`
+  - `isNumber`
+  - `isString`
+  - `isBoolean`
+  - `isArray`
+  - `isPlainObject`
+  - `isNull`
+  - `isNaN`
+  - `isDate`
+  - `isSymbol`
+  - `isFunction`
 
 ### 📝 Documentation
 
